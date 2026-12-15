@@ -1,0 +1,28 @@
+{
+  "name": "story-illustrator",
+  "displayName": "Story Illustrator",
+  "version": "1.0.0",
+  "description": "Turns a story, essay, newsletter or post into a set of hand-drawn ink-and-watercolour illustrations that look like one artist drew them all, with the same characters looking the same in every picture. Scene list first, a frozen style line, character cards and sheets, tested prompts, a picture check against the text, captions, alt text and an honest AI disclosure.",
+  "author": {
+    "name": "The Structure Junkie",
+    "url": "https://thestructurejunkie.com"
+  },
+  "homepage": "https://github.com/thestructurejunkie/story-illustrator",
+  "license": "CC-BY-NC-SA-4.0",
+  "keywords": [
+    "illustration",
+    "ai-illustration",
+    "image-prompts",
+    "consistent-characters",
+    "character-sheet",
+    "storytelling",
+    "storyboard",
+    "picture-book",
+    "newsletter",
+    "substack",
+    "editorial-illustration",
+    "watercolour",
+    "alt-text",
+    "writing"
+  ]
+}

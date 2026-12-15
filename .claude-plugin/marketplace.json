@@ -1,0 +1,27 @@
+{
+  "name": "story-illustrator",
+  "description": "Free skills by The Structure Junkie: Story Illustrator.",
+  "owner": {
+    "name": "The Structure Junkie"
+  },
+  "plugins": [
+    {
+      "name": "story-illustrator",
+      "source": "./plugins/story-illustrator",
+      "description": "Turns your writing into a set of hand-drawn illustrations by one consistent hand, with the same characters in every picture.",
+      "category": "creativity",
+      "tags": [
+        "illustration",
+        "ai-illustration",
+        "image-prompts",
+        "consistent-characters",
+        "character-sheet",
+        "storytelling",
+        "storyboard",
+        "picture-book",
+        "newsletter",
+        "substack"
+      ]
+    }
+  ]
+}
