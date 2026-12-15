@@ -8,6 +8,7 @@ Made by [The Structure Junkie](https://thestructurejunkie.com). Free. Works in C
 
 [![Read the tutorial](https://img.shields.io/badge/%E2%96%B6%20Read%20the%20step--by--step%20tutorial-1f6feb?style=for-the-badge)](TUTORIAL.md)
 [![Download](https://img.shields.io/badge/Download%20the%20skill-D97757?style=for-the-badge)](https://github.com/thestructurejunkie/story-illustrator/releases/latest/download/story-illustrator.zip)
+[![Leave a review](https://img.shields.io/badge/%E2%98%85%20Leave%20a%20review-2da44e?style=for-the-badge)](https://github.com/thestructurejunkie/story-illustrator/issues/new?template=review.yml)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z716KI87)
 
@@ -160,6 +161,15 @@ TUTORIAL.md                   the step-by-step guide
 ```
 
 The skill follows the open [Agent Skills](https://agentskills.io) format, which is why the same folder works in Claude, ChatGPT and Codex.
+
+---
+
+## Tell me how it went
+
+- **Star this repo** (top right of the page) if it helped. It's how other writers find it.
+- **[Leave a review](https://github.com/thestructurejunkie/story-illustrator/issues/new?template=review.yml):** two minutes, a star rating, and a box to tick if I may quote you.
+- **[Show what you made](https://github.com/thestructurejunkie/story-illustrator/discussions/categories/show-and-tell):** post your pictures in Discussions. I'd love to see them.
+- **[Ask a question](https://github.com/thestructurejunkie/story-illustrator/discussions/categories/q-a)** or **[tell me something didn't work](https://github.com/thestructurejunkie/story-illustrator/issues/new?template=problem.yml)**.
 
 ---
 

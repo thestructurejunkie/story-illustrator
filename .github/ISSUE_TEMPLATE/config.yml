@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Show what you made
+    url: https://github.com/thestructurejunkie/story-illustrator/discussions/categories/show-and-tell
+    about: Post the pictures you made with the Story Illustrator. I'd love to see them.
+  - name: Ask a question
+    url: https://github.com/thestructurejunkie/story-illustrator/discussions/categories/q-a
+    about: How do I...? Questions and answers live in Discussions.

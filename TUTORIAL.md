@@ -222,7 +222,13 @@ Paste your text, then any of these:
 
 **Who owns the pictures?** The skill's license covers the skill, not your pictures. What you can do with the pictures depends on the image tool you used, so check its terms.
 
-**Something didn't work.** Open an issue on this repository with the app you used, what you asked for and what came out.
+**Something didn't work.** [Tell me here](https://github.com/thestructurejunkie/story-illustrator/issues/new?template=problem.yml): which app, what you asked for and what came out. Questions go in [Q&A](https://github.com/thestructurejunkie/story-illustrator/discussions/categories/q-a).
+
+---
+
+## Made something?
+
+[Show it off in Discussions](https://github.com/thestructurejunkie/story-illustrator/discussions/categories/show-and-tell), and if the skill earned it, [leave a review](https://github.com/thestructurejunkie/story-illustrator/issues/new?template=review.yml). Two minutes, a star rating, and a box to tick if I may quote you.
 
 ---
 

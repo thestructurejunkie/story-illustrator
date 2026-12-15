@@ -1,0 +1,55 @@
+name: Leave a review
+description: Tell me how the Story Illustrator worked for you. Two minutes, and honest beats nice.
+title: "Review: "
+labels: ["review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for trying the Story Illustrator. What worked, what didn't and what you made are all useful. Your review is public on this page.
+  - type: dropdown
+    id: rating
+    attributes:
+      label: How many stars would you give it?
+      options:
+        - "★★★★★ 5: loved it"
+        - "★★★★☆ 4"
+        - "★★★☆☆ 3"
+        - "★★☆☆☆ 2"
+        - "★☆☆☆☆ 1: didn't work for me"
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where did you use it?
+      multiple: true
+      options:
+        - Claude app
+        - Claude Code
+        - ChatGPT (a Project)
+        - ChatGPT (Skills)
+        - Codex
+        - Another tool
+  - type: textarea
+    id: made
+    attributes:
+      label: What did you illustrate?
+      description: A story, an essay, a newsletter, a picture book... A link to the pictures or the post is very welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked?
+  - type: textarea
+    id: better
+    attributes:
+      label: What didn't, or what would make it better?
+  - type: checkboxes
+    id: quote
+    attributes:
+      label: Can I quote you?
+      options:
+        - label: Yes, you can quote this review, with my GitHub name, on your website and social media.
+          required: false
